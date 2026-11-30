@@ -1,6 +1,7 @@
+
 # Python Bug Fixes
 
-Common Python bugs fixed and explained — real broken scripts with before and after code and what went wrong.
+I kept hitting the same three Python bugs, so I wrote them down as small runnable examples. Each one has the broken version and the fixed version — run the broken one to see the bug happen, then the fixed one to see it work.
 
 Each bug has its own folder with two files:
 
@@ -19,6 +20,8 @@ Each bug has its own folder with two files:
 
 ## How to use it
 
+Run the broken version first — seeing the bug is the point.
+
 ```bash
 # See the bug happen
 python mutable-default-arg/broken.py
@@ -30,3 +33,5 @@ python mutable-default-arg/fixed.py
 ## License
 
 MIT — see `LICENSE`.
+
+Made by PTS6845 — https://battingchart300.github.io
